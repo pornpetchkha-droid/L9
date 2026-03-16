@@ -1,0 +1,36 @@
+.footer {
+    background: linear-gradient(135deg, #2a657f, #203a43, #307897);
+    color: #e9cfcf;
+    padding: 30px 0;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.footer a {
+    color: #e83cc0;
+    font-size: 24px;
+    margin: 0 12px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.footer a:hover {
+    color: #00eaff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+.footer p {
+    margin-top: 15px;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* เส้นบาง ๆ ด้านบน */
+.footer::before {
+    content: "";
+    display: block;
+    width: 80%;
+    height: 1px;
+    background: rgba(255,255,255,0.2);
+    margin: 0 auto 15px;
+}
